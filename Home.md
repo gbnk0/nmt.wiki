@@ -1,1 +1,1 @@
-Welcome to the nmt wiki!
+![](https://raw.githubusercontent.com/gbnk0/nmt/develop/doc/stack.png)
